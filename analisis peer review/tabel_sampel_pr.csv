@@ -1,0 +1,72 @@
+No,PR Number,Judul PR,Author,Tanggal Merge,Member Approval,Nama Reviewer Member,URL
+1,16029,Disable reactions in chat,Zaid0412,2025-05-21,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16029
+2,16316,feat: Add audio settings checkboxes,hlvhe,2025-09-05,Ya,jallamsetty1 (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16316
+3,16744,chore(deps) lib-jitsi-meet@latest,hristoterezov,2025-12-09,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16744
+4,16726,dep(react-native): replace future deprecated SafeAreaView component,Calinteodor,2025-12-02,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16726
+5,16706,chore(deps) lib-jitsi-meet@latest,bgrozev,2025-11-25,Ya,jallamsetty1 (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16706
+6,16668,fix(deps) use Olm from npm,saghul,2025-11-20,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/16668
+7,16653,fix(cleanup_backend): Avoids cleanup when breakout rooms are active.,damencho,2025-11-17,Ya,bgrozev (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16653
+8,16640,"Revert ""fix(large-video): Prevents unnecessary updates when container…",hristoterezov,2025-11-11,Ya,yanas (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16640
+9,16623,chore(deps) lib-jitsi-meet@latest,jallamsetty1,2025-11-05,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16623
+10,16607,Lobby and visitors improvements ,damencho,2025-10-30,Ya,bgrozev (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16607
+11,16595,Do not require WebhooksProxy for jaas dial-in test,bgrozev,2025-10-28,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16595
+12,16577,Minor test fixes,bgrozev,2025-10-23,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16577
+13,16562,Some tests fixes,damencho,2025-10-16,Ya,jallamsetty1 (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16562
+14,16520,Disable urlNormalisation on FF,damencho,2025-10-15,Ya,bgrozev (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16520
+15,16541,feat(visitors): add hideVisitorCountForVisitors config option,mihhu,2025-10-14,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16541
+16,16522,feat(ios) remove Apple Watch app,saghul,2025-10-09,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/16522
+17,16510,test: Fix token for moderation test.,bgrozev,2025-10-06,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16510
+18,16496,test: Add configurable test expectations.,bgrozev,2025-10-02,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16496
+19,16476,feat(visitors): Sends msg history to new visitor nodes.,damencho,2025-09-30,Ya,aaronkvanmeerten (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16476
+20,16466,feat(visitors): Adds support for visitors voting in polls.,damencho,2025-09-26,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16466
+21,16401,feat(lobby) integrate login in lobby + configs,mihhu,2025-09-22,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16401
+22,16429,chore(deps) lib-jitsi-meet@latest,jallamsetty1,2025-09-16,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16429
+23,16409,feat(react-native-sdk): update scripts to add worklets babel plugin de,Calinteodor,2025-09-10,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16409
+24,16389,Added hint to desktop sharing frame rate config,netFLOw95,2025-09-08,Ya,jallamsetty1 (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16389
+25,16383,fix(permissions): Fixes grant moderator after being in lobby.,damencho,2025-08-27,Ya,bgrozev (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16383
+26,16364,test: Add a test for visitors with single sender (PLI).,bgrozev,2025-08-21,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16364
+27,16334,fix(dynamic-branding) expand background color option to support a wide,mihhu,2025-08-18,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16334
+28,16307,fix(accessibility) announce error and warning notifications immediatel,mihhu,2025-08-08,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16307
+29,16303,"Add a test for jaas passcode, refactor tests.",bgrozev,2025-08-06,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16303
+30,16280,fix(lang): Update Latvian language translation,NullIsNot0,2025-07-31,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16280
+31,16238,feat(external-api) Add camera capture command,horymury,2025-07-23,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16238
+32,16251,Fixes filtering stanza values,damencho,2025-07-21,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16251
+33,16230,chore(android/sdk): fix compileOnly set dependency related to rn-video,Calinteodor,2025-07-14,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16230
+34,16220,chore(deps) lib-jitsi-meet@latest,jallamsetty1,2025-07-10,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16220
+35,16201,fix: Do not merge participants and moderators into room metadata.,bgrozev,2025-07-08,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16201
+36,16193,fix(file-sharing) hide upload button for visitors,saghul,2025-07-04,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16193
+37,16170,fix(PressureObserver) adapt to API changes,saghul,2025-07-01,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/16170
+38,16165,feat: allow private chats between users and moderators,quitrk,2025-06-26,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16165
+39,16151,fix(ios) remove unused entitlement,saghul,2025-06-18,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/16151
+40,16138,fix(config): Moves a property to dynamic branding.,damencho,2025-06-13,Ya,"jallamsetty1 (MEMBER), saghul (MEMBER)",https://github.com/jitsi/jitsi-meet/pull/16138
+41,16122,feat(file-sharing): Update wrong fields.,damencho,2025-06-06,Ya,"jallamsetty1 (MEMBER), saghul (MEMBER)",https://github.com/jitsi/jitsi-meet/pull/16122
+42,16104,fix(conference): show hours in duration instead of undefined,nbitzz,2025-06-03,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16104
+43,16092,chore(deps) lib-jitsi-meet@latest,jallamsetty1,2025-05-28,Ya,"saghul (MEMBER), damencho (MEMBER)",https://github.com/jitsi/jitsi-meet/pull/16092
+44,16075,chore(deps) lib-jitsi-meet@latest,damencho,2025-05-24,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16075
+45,16060,Fix analytics loadscript call to match new function signature,daimoc,2025-05-21,Ya,hristoterezov (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16060
+46,16044,lang: Update Italian translation,vanmatten,2025-05-17,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16044
+47,16036,feat(av-moderation): Updates startMuted policy in metadata.,damencho,2025-05-15,Ya,jallamsetty1 (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16036
+48,16019,Updated startMuted test (behaviour changed in jitsi/jicofo#1219.,bgrozev,2025-05-12,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16019
+49,16001,lang: update German translation,csett86,2025-05-06,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/16001
+50,15988,feat(tests): Prefer to generate token for dial in.,damencho,2025-05-05,Ya,aaronkvanmeerten (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15988
+51,15977,chore(deps) lib-jitsi-meet@latest,hristoterezov,2025-04-30,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15977
+52,15950,fix(codecSelection): test,hristoterezov,2025-04-23,Ya,jallamsetty1 (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15950
+53,15932,chore(deps) npm audit fix,saghul,2025-04-14,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/15932
+54,15925,fix(overlay|prejoin) Added level to items with heading role,raduanastase8x8,2025-04-11,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15925
+55,15910,fix(config) Update the codec preference order,jallamsetty1,2025-04-09,Ya,"damencho (MEMBER), saghul (MEMBER)",https://github.com/jitsi/jitsi-meet/pull/15910
+56,15874,Removes BackHandler.removeEventListener,jplandry908,2025-04-03,Ya,"saghul (MEMBER), saghul (MEMBER)",https://github.com/jitsi/jitsi-meet/pull/15874
+57,15855,Polls and group chat permissions backend,damencho,2025-03-31,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15855
+58,15839,fix(ios) skip check for manual audio in (de)activateWithAudioSession,saghul,2025-03-25,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/15839
+59,15818,Fix External Links Opening in Same Tab,naman9271,2025-03-20,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15818
+60,15802,chore(deps) lib-jitsi-meet@latest,jallamsetty1,2025-03-17,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15802
+61,15763,feat(logging): Let ljm handle its logging to rtcStats.,damencho,2025-03-13,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/15763
+62,15745,"fix(android,ios) set native view background matching JS",saghul,2025-03-11,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/15745
+63,15713,"Fix the box problem, by hiding it on submitting the messge",ahmedasad236,2025-03-06,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15713
+64,15706,feat(tests): Fixes the checks when to use token.,damencho,2025-03-05,Ya,hristoterezov (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15706
+65,15698,"fix(ios) fix exporting JitsiMeetView.{start,stop}Recording to Swift",saghul,2025-03-04,Tidak,-,https://github.com/jitsi/jitsi-meet/pull/15698
+66,15671,feat(conference/native): hide LonelyMeetingExperience button,Calinteodor,2025-02-26,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15671
+67,15646,chore(deps) lib-jitsi-meet@latest,hristoterezov,2025-02-21,Ya,jallamsetty1 (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15646
+68,15627,fix(avmoderation): Fix actor jid.,damencho,2025-02-19,Ya,saghul (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15627
+69,15607,"Lock room, mute and grant moderator tests.",damencho,2025-02-13,Ya,hristoterezov (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15607
+70,15593,fix(tests): add more time for getNotificationText.,hristoterezov,2025-02-11,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15593
+71,15573,fix(analytics): remove overwritesWatchRTC* props,hristoterezov,2025-02-06,Ya,damencho (MEMBER),https://github.com/jitsi/jitsi-meet/pull/15573

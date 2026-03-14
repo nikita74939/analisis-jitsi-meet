@@ -1,0 +1,104 @@
+
+=============================================================
+RINGKASAN ANALISIS KOMENTAR — KLAUSUL 7.4 KOMUNIKASI
+=============================================================
+Populasi PR merged 2025        : 264 PR
+Sampel dianalisis              : 30 PR (systematic, interval=8)
+Total komentar ditemukan       : 29 komentar
+Komentar berisi keputusan      : 12 (41.4%)
+PR yang ada keputusan terdok.  : 5 dari 30 (16.7%)
+
+Dianalisis pada: 2026-03-14 07:57:16
+=============================================================
+
+DETAIL PER PR:
+#16029 | Disable reactions in chat
+  Tanggal : 2025-05-21 | Komentar: 6 | Keputusan: 2 | Ya
+
+#16667 | fix(lang): add the missing translation (German)
+  Tanggal : 2025-11-18 | Komentar: 3 | Keputusan: 3 | Ya
+
+#16770 | feat(lobby): Handle disabling lobby.
+  Tanggal : 2025-12-16 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16732 | fix(visitors): Fix s2sout host-unknown errors by skipping do
+  Tanggal : 2025-12-04 | Komentar: 1 | Keputusan: 1 | Ya
+
+#16716 | chore(ci): bump actions/checkout from 4 to 6
+  Tanggal : 2025-11-27 | Komentar: 1 | Keputusan: 0 | Tidak
+
+#16688 | chore(deps) lib-jitsi-meet@latest
+  Tanggal : 2025-11-21 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16672 | fix(muc_rate_limit): Check connection when processing rate l
+  Tanggal : 2025-11-18 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16649 | feat(jwt): Supports JWKS endpoint.
+  Tanggal : 2025-11-17 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16585 | Change toolbar background color from IFrame API #16468 fixed
+  Tanggal : 2025-11-11 | Komentar: 13 | Keputusan: 5 | Ya
+
+#16623 | chore(deps) lib-jitsi-meet@latest
+  Tanggal : 2025-11-05 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16597 | feat: Add polls/file sharing buttons and disableChat config 
+  Tanggal : 2025-11-03 | Komentar: 2 | Keputusan: 0 | Tidak
+
+#16596 | fix(tests): Give some time for recording link to be received
+  Tanggal : 2025-10-28 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16584 | lang: Update Italian translation
+  Tanggal : 2025-10-23 | Komentar: 1 | Keputusan: 1 | Ya
+
+#16566 | fix(tests) Increase backToP2PDelay to 3 secs.
+  Tanggal : 2025-10-17 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16551 | feat(prejoin): fix room name backdrop and button sizes
+  Tanggal : 2025-10-16 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16546 | feat(keyboard-shortcuts): Adds support for any keyboard layo
+  Tanggal : 2025-10-14 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16538 | fix: Fix dial-in test (wait until the dialog is closed).
+  Tanggal : 2025-10-13 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16499 | fix(chat): improve naming convention for unread items
+  Tanggal : 2025-10-09 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16510 | test: Fix token for moderation test.
+  Tanggal : 2025-10-06 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16497 | fix(tests): Fixes randomly failing start muted test.
+  Tanggal : 2025-10-02 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16483 | fix(chat): Fixes sending message after system message.
+  Tanggal : 2025-10-01 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16472 | chore(deps) lib-jitsi-meet@latest
+  Tanggal : 2025-09-26 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16458 | chore(deps) lib-jitsi-meet@latest
+  Tanggal : 2025-09-24 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16437 | feat(notifications/native): fix case for notifications with 
+  Tanggal : 2025-09-19 | Komentar: 2 | Keputusan: 0 | Tidak
+
+#16427 | feat: Requires a moderator to start a moderated room without
+  Tanggal : 2025-09-16 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16411 | fix(lobby): Clear any params set on destroy lobby.
+  Tanggal : 2025-09-09 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16405 | fix: Fixes log message about meeting id.
+  Tanggal : 2025-09-05 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16383 | fix(permissions): Fixes grant moderator after being in lobby
+  Tanggal : 2025-08-27 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16367 | Updates tests for webhooks and iframeAPI events 
+  Tanggal : 2025-08-22 | Komentar: 0 | Keputusan: 0 | Tidak
+
+#16349 | fix: More fixes sending metadata to jicofo.
+  Tanggal : 2025-08-18 | Komentar: 0 | Keputusan: 0 | Tidak
+

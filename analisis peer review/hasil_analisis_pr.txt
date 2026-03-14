@@ -1,0 +1,450 @@
+
+=============================================================
+RINGKASAN HASIL ANALISIS PR JITSI MEET 2025
+=============================================================
+Populasi (total PR merged 2025)  : 709 PR
+Jumlah sampel (10%)              : 71 PR
+Metode sampling                  : Systematic sampling (interval=9)
+
+Hasil:
+- PR dengan Member/Collaborator approval : 62 PR (87.3%)
+- PR tanpa Member/Collaborator approval  : 9 PR (12.7%)
+
+Kesimpulan:
+87.3% dari 71 PR sampel mendapatkan persetujuan
+dari akun dengan asosiasi Member, Collaborator, atau Owner,
+membuktikan adanya kepemimpinan yang terstruktur dan konsisten
+dalam setiap keputusan teknis (ISO 9001:2015 Klausul 5.1).
+
+Dianalisis pada: 2026-03-14 07:30:25
+=============================================================
+
+
+DETAIL SAMPEL:
+------------------------------------------------------------
+#16029 | Disable reactions in chat
+  Author : Zaid0412
+  Merged : 2025-05-21
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16029
+
+#16316 | feat: Add audio settings checkboxes
+  Author : hlvhe
+  Merged : 2025-09-05
+  Approval Member: Ya (jallamsetty1 (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16316
+
+#16744 | chore(deps) lib-jitsi-meet@latest
+  Author : hristoterezov
+  Merged : 2025-12-09
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16744
+
+#16726 | dep(react-native): replace future deprecated SafeAreaView component
+  Author : Calinteodor
+  Merged : 2025-12-02
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16726
+
+#16706 | chore(deps) lib-jitsi-meet@latest
+  Author : bgrozev
+  Merged : 2025-11-25
+  Approval Member: Ya (jallamsetty1 (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16706
+
+#16668 | fix(deps) use Olm from npm
+  Author : saghul
+  Merged : 2025-11-20
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16668
+
+#16653 | fix(cleanup_backend): Avoids cleanup when breakout rooms are active.
+  Author : damencho
+  Merged : 2025-11-17
+  Approval Member: Ya (bgrozev (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16653
+
+#16640 | Revert "fix(large-video): Prevents unnecessary updates when container…
+  Author : hristoterezov
+  Merged : 2025-11-11
+  Approval Member: Ya (yanas (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16640
+
+#16623 | chore(deps) lib-jitsi-meet@latest
+  Author : jallamsetty1
+  Merged : 2025-11-05
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16623
+
+#16607 | Lobby and visitors improvements 
+  Author : damencho
+  Merged : 2025-10-30
+  Approval Member: Ya (bgrozev (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16607
+
+#16595 | Do not require WebhooksProxy for jaas dial-in test
+  Author : bgrozev
+  Merged : 2025-10-28
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16595
+
+#16577 | Minor test fixes
+  Author : bgrozev
+  Merged : 2025-10-23
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16577
+
+#16562 | Some tests fixes
+  Author : damencho
+  Merged : 2025-10-16
+  Approval Member: Ya (jallamsetty1 (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16562
+
+#16520 | Disable urlNormalisation on FF
+  Author : damencho
+  Merged : 2025-10-15
+  Approval Member: Ya (bgrozev (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16520
+
+#16541 | feat(visitors): add hideVisitorCountForVisitors config option
+  Author : mihhu
+  Merged : 2025-10-14
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16541
+
+#16522 | feat(ios) remove Apple Watch app
+  Author : saghul
+  Merged : 2025-10-09
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16522
+
+#16510 | test: Fix token for moderation test.
+  Author : bgrozev
+  Merged : 2025-10-06
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16510
+
+#16496 | test: Add configurable test expectations.
+  Author : bgrozev
+  Merged : 2025-10-02
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16496
+
+#16476 | feat(visitors): Sends msg history to new visitor nodes.
+  Author : damencho
+  Merged : 2025-09-30
+  Approval Member: Ya (aaronkvanmeerten (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16476
+
+#16466 | feat(visitors): Adds support for visitors voting in polls.
+  Author : damencho
+  Merged : 2025-09-26
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16466
+
+#16401 | feat(lobby) integrate login in lobby + configs
+  Author : mihhu
+  Merged : 2025-09-22
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16401
+
+#16429 | chore(deps) lib-jitsi-meet@latest
+  Author : jallamsetty1
+  Merged : 2025-09-16
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16429
+
+#16409 | feat(react-native-sdk): update scripts to add worklets babel plugin de
+  Author : Calinteodor
+  Merged : 2025-09-10
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16409
+
+#16389 | Added hint to desktop sharing frame rate config
+  Author : netFLOw95
+  Merged : 2025-09-08
+  Approval Member: Ya (jallamsetty1 (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16389
+
+#16383 | fix(permissions): Fixes grant moderator after being in lobby.
+  Author : damencho
+  Merged : 2025-08-27
+  Approval Member: Ya (bgrozev (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16383
+
+#16364 | test: Add a test for visitors with single sender (PLI).
+  Author : bgrozev
+  Merged : 2025-08-21
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16364
+
+#16334 | fix(dynamic-branding) expand background color option to support a wide
+  Author : mihhu
+  Merged : 2025-08-18
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16334
+
+#16307 | fix(accessibility) announce error and warning notifications immediatel
+  Author : mihhu
+  Merged : 2025-08-08
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16307
+
+#16303 | Add a test for jaas passcode, refactor tests.
+  Author : bgrozev
+  Merged : 2025-08-06
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16303
+
+#16280 | fix(lang): Update Latvian language translation
+  Author : NullIsNot0
+  Merged : 2025-07-31
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16280
+
+#16238 | feat(external-api) Add camera capture command
+  Author : horymury
+  Merged : 2025-07-23
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16238
+
+#16251 | Fixes filtering stanza values
+  Author : damencho
+  Merged : 2025-07-21
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16251
+
+#16230 | chore(android/sdk): fix compileOnly set dependency related to rn-video
+  Author : Calinteodor
+  Merged : 2025-07-14
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16230
+
+#16220 | chore(deps) lib-jitsi-meet@latest
+  Author : jallamsetty1
+  Merged : 2025-07-10
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16220
+
+#16201 | fix: Do not merge participants and moderators into room metadata.
+  Author : bgrozev
+  Merged : 2025-07-08
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16201
+
+#16193 | fix(file-sharing) hide upload button for visitors
+  Author : saghul
+  Merged : 2025-07-04
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16193
+
+#16170 | fix(PressureObserver) adapt to API changes
+  Author : saghul
+  Merged : 2025-07-01
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16170
+
+#16165 | feat: allow private chats between users and moderators
+  Author : quitrk
+  Merged : 2025-06-26
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16165
+
+#16151 | fix(ios) remove unused entitlement
+  Author : saghul
+  Merged : 2025-06-18
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16151
+
+#16138 | fix(config): Moves a property to dynamic branding.
+  Author : damencho
+  Merged : 2025-06-13
+  Approval Member: Ya (jallamsetty1 (MEMBER), saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16138
+
+#16122 | feat(file-sharing): Update wrong fields.
+  Author : damencho
+  Merged : 2025-06-06
+  Approval Member: Ya (jallamsetty1 (MEMBER), saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16122
+
+#16104 | fix(conference): show hours in duration instead of undefined
+  Author : nbitzz
+  Merged : 2025-06-03
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16104
+
+#16092 | chore(deps) lib-jitsi-meet@latest
+  Author : jallamsetty1
+  Merged : 2025-05-28
+  Approval Member: Ya (saghul (MEMBER), damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16092
+
+#16075 | chore(deps) lib-jitsi-meet@latest
+  Author : damencho
+  Merged : 2025-05-24
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16075
+
+#16060 | Fix analytics loadscript call to match new function signature
+  Author : daimoc
+  Merged : 2025-05-21
+  Approval Member: Ya (hristoterezov (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16060
+
+#16044 | lang: Update Italian translation
+  Author : vanmatten
+  Merged : 2025-05-17
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16044
+
+#16036 | feat(av-moderation): Updates startMuted policy in metadata.
+  Author : damencho
+  Merged : 2025-05-15
+  Approval Member: Ya (jallamsetty1 (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16036
+
+#16019 | Updated startMuted test (behaviour changed in jitsi/jicofo#1219.
+  Author : bgrozev
+  Merged : 2025-05-12
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16019
+
+#16001 | lang: update German translation
+  Author : csett86
+  Merged : 2025-05-06
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/16001
+
+#15988 | feat(tests): Prefer to generate token for dial in.
+  Author : damencho
+  Merged : 2025-05-05
+  Approval Member: Ya (aaronkvanmeerten (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15988
+
+#15977 | chore(deps) lib-jitsi-meet@latest
+  Author : hristoterezov
+  Merged : 2025-04-30
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15977
+
+#15950 | fix(codecSelection): test
+  Author : hristoterezov
+  Merged : 2025-04-23
+  Approval Member: Ya (jallamsetty1 (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15950
+
+#15932 | chore(deps) npm audit fix
+  Author : saghul
+  Merged : 2025-04-14
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15932
+
+#15925 | fix(overlay|prejoin) Added level to items with heading role
+  Author : raduanastase8x8
+  Merged : 2025-04-11
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15925
+
+#15910 | fix(config) Update the codec preference order
+  Author : jallamsetty1
+  Merged : 2025-04-09
+  Approval Member: Ya (damencho (MEMBER), saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15910
+
+#15874 | Removes BackHandler.removeEventListener
+  Author : jplandry908
+  Merged : 2025-04-03
+  Approval Member: Ya (saghul (MEMBER), saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15874
+
+#15855 | Polls and group chat permissions backend
+  Author : damencho
+  Merged : 2025-03-31
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15855
+
+#15839 | fix(ios) skip check for manual audio in (de)activateWithAudioSession
+  Author : saghul
+  Merged : 2025-03-25
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15839
+
+#15818 | Fix External Links Opening in Same Tab
+  Author : naman9271
+  Merged : 2025-03-20
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15818
+
+#15802 | chore(deps) lib-jitsi-meet@latest
+  Author : jallamsetty1
+  Merged : 2025-03-17
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15802
+
+#15763 | feat(logging): Let ljm handle its logging to rtcStats.
+  Author : damencho
+  Merged : 2025-03-13
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15763
+
+#15745 | fix(android,ios) set native view background matching JS
+  Author : saghul
+  Merged : 2025-03-11
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15745
+
+#15713 | Fix the box problem, by hiding it on submitting the messge
+  Author : ahmedasad236
+  Merged : 2025-03-06
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15713
+
+#15706 | feat(tests): Fixes the checks when to use token.
+  Author : damencho
+  Merged : 2025-03-05
+  Approval Member: Ya (hristoterezov (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15706
+
+#15698 | fix(ios) fix exporting JitsiMeetView.{start,stop}Recording to Swift
+  Author : saghul
+  Merged : 2025-03-04
+  Approval Member: Tidak (-)
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15698
+
+#15671 | feat(conference/native): hide LonelyMeetingExperience button
+  Author : Calinteodor
+  Merged : 2025-02-26
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15671
+
+#15646 | chore(deps) lib-jitsi-meet@latest
+  Author : hristoterezov
+  Merged : 2025-02-21
+  Approval Member: Ya (jallamsetty1 (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15646
+
+#15627 | fix(avmoderation): Fix actor jid.
+  Author : damencho
+  Merged : 2025-02-19
+  Approval Member: Ya (saghul (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15627
+
+#15607 | Lock room, mute and grant moderator tests.
+  Author : damencho
+  Merged : 2025-02-13
+  Approval Member: Ya (hristoterezov (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15607
+
+#15593 | fix(tests): add more time for getNotificationText.
+  Author : hristoterezov
+  Merged : 2025-02-11
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15593
+
+#15573 | fix(analytics): remove overwritesWatchRTC* props
+  Author : hristoterezov
+  Merged : 2025-02-06
+  Approval Member: Ya (damencho (MEMBER))
+  URL    : https://github.com/jitsi/jitsi-meet/pull/15573
+
